@@ -1,0 +1,185 @@
+/* ============================================
+   TASKIFY COLOR CHARTER - QUICK REFERENCE
+   ============================================ */
+
+/* PRIMARY COLORS */
+color: var(--primary-blue);     /* #3B82F6 */
+color: var(--primary-purple);   /* #8B5CF6 */
+
+/* GRADIENTS - READY TO USE */
+background: var(--primary-gradient);           /* Main gradient 135deg */
+background: var(--primary-gradient-hover);     /* Darker gradient */
+background: var(--primary-gradient-dark);      /* Very dark gradient */
+background: var(--gradient-blue-purple);       /* Deep blue-purple */
+background: var(--gradient-light-soft);        /* Soft light gradient */
+background: var(--gradient-vivid);             /* Vibrant blue-purple */
+background: var(--gradient-sunset);            /* Multi-stop gradient */
+
+/* BACKGROUND COLORS */
+background-color: var(--bg-primary);       /* White #FFFFFF */
+background-color: var(--bg-secondary);     /* Light #F8FAFC */
+background-color: var(--bg-tertiary);      /* Lighter #F1F5F9 */
+background-color: var(--bg-light);         /* Very light #FAFBFC */
+
+/* GRADIENT BACKGROUNDS */
+background: var(--bg-gradient-subtle);     /* Subtle blue-purple */
+background: var(--bg-gradient-light);      /* Light variant */
+
+/* TEXT COLORS */
+color: var(--text-primary);                /* Dark #1E293B */
+color: var(--text-secondary);              /* Gray #64748B */
+color: var(--text-tertiary);               /* Light gray #94A3B8 */
+color: var(--text-white);                  /* White #FFFFFF */
+background: var(--text-gradient);          /* Gradient text */
+
+/* BORDERS */
+border-color: var(--border-light);         /* Light #E2E8F0 */
+border-color: var(--border-medium);        /* Medium #CBD5E1 */
+border-color: var(--border-blue-light);    /* Blue #DBEAFE */
+border-color: var(--border-purple-light);  /* Purple #E9D5FF */
+border: var(--border-gradient);            /* Gradient border */
+
+/* SHADOWS */
+box-shadow: var(--shadow-sm);              /* Subtle shadow */
+box-shadow: var(--shadow-md);              /* Medium shadow */
+box-shadow: var(--shadow-lg);              /* Large shadow */
+box-shadow: var(--shadow-xl);              /* XL shadow */
+box-shadow: var(--shadow-gradient);        /* Colored shadow */
+
+/* UTILITY CLASSES - COPY & PASTE */
+
+/* Text */
+class="gradient-text"              /* Gradient text effect */
+class="gradient-text-reverse"      /* Reversed gradient text */
+class="gradient-text-vibrant"      /* Vibrant gradient text */
+
+/* Backgrounds */
+class="gradient-bg"                /* Primary gradient background */
+class="gradient-bg-light"          /* Light gradient background */
+class="gradient-bg-reverse"        /* Reversed gradient background */
+class="gradient-bg-vibrant"        /* Vibrant gradient background */
+class="gradient-bg-sunset"         /* Sunset multi-stop background */
+class="gradient-bg-blue-purple"    /* Blue-purple gradient */
+class="bg-subtle-gradient"         /* Subtle gradient background */
+class="bg-light-gradient"          /* Light gradient background */
+
+/* Borders */
+class="gradient-border"            /* Gradient border */
+class="gradient-border-light"      /* Light gradient border */
+class="gradient-border-blue"       /* Blue border */
+class="gradient-border-purple"     /* Purple border */
+
+/* Shadows */
+class="shadow-gradient"            /* Colored shadow */
+class="shadow-lg-gradient"         /* Large colored shadow */
+
+/* Buttons */
+class="btn-primary"                /* Primary button - blue-purple gradient */
+class="btn-secondary"              /* Secondary button - purple */
+class="btn-ghost"                  /* Ghost button - transparent */
+
+/* Cards */
+class="card-gradient"              /* Blue-tinted card */
+class="card-gradient-purple"       /* Purple-tinted card */
+class="card-gradient-both"         /* Blue and purple tinted card */
+
+/* Badges */
+class="badge-blue"                 /* Blue badge */
+class="badge-purple"               /* Purple badge */
+class="badge-gradient"             /* Gradient badge */
+
+/* Animations */
+class="animate-fadeIn"             /* Fade in + slide up */
+class="animate-slideIn"            /* Slide in from left */
+class="animate-slideInRight"       /* Slide in from right */
+class="animate-slideUp"            /* Slide in from bottom */
+class="animate-pulse"              /* Pulsing effect */
+class="animate-shimmer"            /* Loading shimmer */
+class="animate-gradient"           /* Animated gradient shift */
+class="animate-glow"               /* Glowing effect */
+
+/* COMMON PATTERNS */
+
+/* Hero Section */
+<div class="gradient-bg min-h-screen flex items-center">
+  <h1 class="gradient-text text-4xl">Title</h1>
+  <button class="btn-primary">Action</button>
+</div>
+
+/* Card Component */
+<div class="card-gradient-both p-6 shadow-gradient rounded-lg">
+  <h3 class="text-text-primary font-semibold">Title</h3>
+  <p class="text-text-secondary">Description</p>
+</div>
+
+/* Feature Box */
+<div class="bg-gradient-subtle border-gradient p-6 rounded-lg">
+  <div class="w-12 h-12 rounded-md gradient-bg mb-4"></div>
+  <h4 class="gradient-text">Feature Name</h4>
+</div>
+
+/* Button Group */
+<div class="flex gap-3">
+  <button class="btn-primary">Save</button>
+  <button class="btn-secondary">Edit</button>
+  <button class="btn-ghost">Cancel</button>
+</div>
+
+/* Status Badge */
+<span class="badge-gradient">Active</span>
+<span class="badge-blue">Info</span>
+<span class="badge-purple">Special</span>
+
+/* Loading State */
+<div class="animate-shimmer h-12 rounded-lg"></div>
+<div class="animate-pulse">
+  <div class="h-4 bg-gray-200 rounded"></div>
+</div>
+
+/* Gradient Text Heading */
+<h1 class="gradient-text text-5xl font-bold">Your Heading Here</h1>
+
+/* Interactive Card with Hover */
+<div class="card-gradient-both p-6 hover:shadow-lg-gradient
+            transition-all duration-300 cursor-pointer">
+  Content
+</div>
+
+/* Dark Mode Aware Component */
+<div class="gradient-border-light bg-bg-primary text-text-primary
+            dark:bg-bg-secondary dark:text-text-secondary">
+  This adapts to dark mode automatically
+</div>
+
+/* COLOR HEX REFERENCE */
+/*
+Blue Range:
+  #EFF6FF (50)  #DBEAFE (100)  #BFDBFE (200)  #93C5FD (300)
+  #60A5FA (400)  #3B82F6 (500)  #2563EB (600)  #1D4ED8 (700)
+  #1E40AF (800)  #1E3A8A (900)
+
+Purple Range:
+  #FAF5FF (50)   #F3E8FF (100)  #E9D5FF (200)  #D8B4FE (300)
+  #C084FC (400)  #A855F7 (500)  #9333EA (600)  #7E22CE (700)
+  #6B21A8 (800)  #581C87 (900)
+
+Status Colors:
+  Success: #22C55E    Warning: #F59E0B    Error: #EF4444    Info: #3B82F6
+
+Neutrals:
+  White: #FFFFFF      Light: #F8FAFC      Lighter: #F1F5F9   Dark: #0F172A
+*/
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+  /* Automatically uses smaller radius */
+}
+
+@media (max-width: 768px) {
+  /* Automatically uses mobile-friendly spacing */
+}
+
+/* ============================================
+   🎨 TASKIFY BLUE-PURPLE-WHITE THEME
+   Use these variables consistently across the app!
+   ============================================ */
